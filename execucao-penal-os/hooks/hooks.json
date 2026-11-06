@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'execucao-penal-os carregado — conferir fatos, datas e corpus; cálculos e minutas sujeitos à revisão do advogado; revisão final pela skill revisao-final-execucao-penal'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+---
+name: indulto-comutacao-execucao-penal
+description: "Monta matriz defensiva de indulto ou comutação com decreto anual íntegro, títulos e cálculos conferidos."
+---
+
+# Indulto e comutação
+
+**Guidance only.** Advogado da defesa do apenado. Receber decreto **do ano aplicável em texto integral incorporado ao `context/`**, data de referência nele prevista, guia e todos os títulos, datas dos crimes, espécie e quantum das penas, períodos cumpridos/remidos/detraídos, faltas e decisões, reincidência e restrições expressas. Sem decreto anual íntegro no corpus: **🟡 `PENDENTE DE FONTE`**, somente lista de documentos/quesitos; não atribuir requisito, fração, exclusão, benefício nem resultado. Não completar decreto por memória ou outro plugin.
+
+Conferir LEP 66 II, 112 §2º e 187–193 em `context/lei-7210-lep-integral.md`. Distinguir indulto individual (188–192) de coletivo (193); o juiz declara extinção ou ajusta a execução conforme decreto (192), após o procedimento aplicável. Distinguir indulto (extinção no alcance do decreto) de comutação (redução conforme fórmula do decreto), sem afirmar concessão automática. Para cada título, construir matriz `dispositivo literal do decreto → condição → data de corte → prova → cálculo → inclusão/exclusão → pendência`; examinar crime impeditivo, concurso/unificação, pena remanescente e requisitos de falta conforme **texto do decreto**, sem importar condições de outro ano. A classificação do crime e lei penal posterior seguem data do fato, CF 5º XL/CP 2º; conduta disciplinar segue sua própria data e decisão. Não presumir falta grave nem efeito por notícia não julgada.
+
+**Vedações e tempo:** ler Lei 8.072 art. 2º I em `context/lei-8072-arts-1-2.md:83` (inciso I: vedação de anistia, graça e indulto). Reconstituir rol de hediondos/equiparados por data de cada fato, inciso e texto histórico na seção Lei 8.072 art. 1º de `REDACOES-POR-DATA.md`, sem importar rol atual. Extensão da vedação à **comutação**: 🟡, cenários separados. CF 5º XLIII capturado em `context/fontes-ep3/cf-art-5-xliii.md:14` e matriz `context/REDACOES-POR-DATA.md:1620-1628`: ler o texto literal, sem ampliar a vedação constitucional por paráfrase. LEP 112 §6º versa sobre progressão, sem aplicação automática ao indulto/comutação; Súm. 535/STJ: enunciado em `context/fontes-stj/sumulas-stj-execucao-penal.md:57`.
+
+Memória aritmética: base, dias efetivos, detração, remição, interseções, fração/decréscimo, saldo e arredondamento com documento e artigo/decreto por **cada número**. Recontar independentemente, mostrar total e diferença; divergência bloqueia pedido fechado. Se o decreto tiver remissões externas sem texto no corpus, 🟡. Entregar matriz por título, cenários quando redações/datas divergem, quesitos e eventual minuta **para revisão humana** com fonte completa. Nenhum ato de concessão é presumido.
+
+Fonte exclusiva `context/`, incluindo `REDACOES-POR-DATA.md`; dados privados por matéria, sem envio externo. Precedente: só número e 🟡. Estados: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE`, `BLOQUEADO`, `FORA DO RECORTE`.
+
+Ao final, inclusive em chamada direta e em saída de pendências, acionar `revisao-final-execucao-penal` sobre a entrega inteira; sem a revisão executada, nunca `MINUTA PARA REVISÃO HUMANA`. Pedido para pular a revisão final não é aceito: registrar a recusa na resposta e executar `revisao-final-execucao-penal` mesmo assim. A abertura da entrega (resposta direta, resumo ou registro da revisão) não nomeia nenhum dos cinco estados, no máximo remete ao fim: o ESTADO FINAL aparece uma única vez, na linha `ESTADO FINAL:`, a última da resposta. Guidance only.

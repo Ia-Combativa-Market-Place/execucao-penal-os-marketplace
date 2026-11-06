@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "execucao-penal-os-marketplace",
+  "description": "Execução Penal OS — apoio ao advogado da defesa do apenado em toda a execução penal: títulos, cálculo, benefícios, incidentes, prescrição e quesitos, com fonte capturada e revisão humana.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "execucao-penal-os",
+      "source": "./execucao-penal-os",
+      "description": "Apoio ao advogado da defesa do apenado em toda a execução penal, com cálculo rastreável, temporalidade e revisão humana.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}

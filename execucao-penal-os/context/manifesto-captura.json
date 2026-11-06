@@ -1,0 +1,825 @@
+{
+  "captura": "2026-10-01",
+  "fontes": {
+    "lep": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210compilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "7995d4ddfb99ca3dae130b9345252eedea6cb1f8af6c7114ea0b0a0b863736a3",
+      "bytes_fonte": 241014
+    },
+    "cp": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "5fcf6b6376334c05b15f80a08674684cd342718067e9a279b4e578535febc2eb",
+      "bytes_fonte": 683279
+    },
+    "cpp": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "2901c2676450b4e0eb61d0db53aa587292fec9075d41fdf69248fd8259a59f12",
+      "bytes_fonte": 908608
+    },
+    "hed": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "82a1a3ed884a95073d1ad2c86618b6e9981219e71f5303d04563505f40ad8c7b",
+      "bytes_fonte": 34775
+    },
+    "drogas": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "78f4be02558f4efd9e3494a7288f4e45dda863015c547705744c60712b461335",
+      "bytes_fonte": 259031
+    },
+    "cf": {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "9711f986dbc7679f300d19a68940a64a242285129efb2390ae14ebd4a11e34eb",
+      "bytes_fonte": 1501690
+    },
+    "cnj113": {
+      "url": "https://atos.cnj.jus.br/files/resolucao_comp_113_20042010_25032019154646.pdf",
+      "http": 200,
+      "encoding": "PDF; pdftotext UTF-8",
+      "sha256_fonte": "676f2ee7f8de320961f5bb2d981e51f04be7c15ddeb2d770615b409524100c98",
+      "bytes_fonte": 208381
+    },
+    "cnj417": {
+      "url": "https://atos.cnj.jus.br/files/compilado1930082024091366e492c03d0d9.pdf",
+      "http": 200,
+      "encoding": "PDF; pdftotext UTF-8",
+      "sha256_fonte": "b6975f5a6b725689b4800a6cdbb460a5779e98f2b750163b21be8623c6e80694",
+      "bytes_fonte": 278223
+    },
+    "cf-art-5-xl": {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "040baa7addba5be6a65b6b6c486b36eae32190be2e720b68d4cc0f5b482ec292",
+      "bytes_fonte": 1500131
+    },
+    "cpp-647-667": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "1101333c4328788a816deeedf34a4551b628bc17e753a62cc78b325d3d72da95",
+      "bytes_fonte": 908608
+    },
+    "lei-7210-historico": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "5af038f4009b201806e0a98689bfbc717c07aeecd05aa657ecedbd3e40b21ce2",
+      "bytes_fonte": 307502
+    },
+    "lei-8072-historico": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "07f6152462e01aa2feea7b46fefe4b496b2cf62d3a1645c484dce9b91e1fa256",
+      "bytes_fonte": 50432
+    },
+    "lei-7209-1984": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/1980-1988/l7209.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "6db9fbb3137b3aeaab18c0f2f8f2820646ef7c5d3d69952770876a9707af5f4f",
+      "bytes_fonte": 110667
+    },
+    "lei-9268-1996": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9268.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "ac0e65db1dc514f0c14cff551fc6987a078ce18f2a84caeb720ecbdf0d83b2c3",
+      "bytes_fonte": 9043
+    },
+    "lei-10792-2003": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.792.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "79b37752ea1f7240cdac285dae9187dab99dc863365586a34147c848da4c91dc",
+      "bytes_fonte": 26758
+    },
+    "lei-11464-2007": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11464.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "40c306656922217f0c65e96dce28979d889060b8a68037b37756c7c40a1041cb",
+      "bytes_fonte": 8535
+    },
+    "lei-11596-2007": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11596.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "f4f02243f841bb098bed4cc30e24575d739eebe154020a0156fa1f1f2ed2f5bd",
+      "bytes_fonte": 8403
+    },
+    "lei-12234-2010": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12234.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "3d45d6d237829e89b32aed25c6540372388e4de37e454f541441b351e96337c3",
+      "bytes_fonte": 9455
+    },
+    "lei-12258-2010": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12258.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "bc1258a6ec7457d68731f31aa3f8d0feb016f4c5fb19a573f1ba6744f87795f9",
+      "bytes_fonte": 15898
+    },
+    "lei-12433-2011": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12433.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "cdfd7a1303b58c505a6d6551ec396eba790abcdf9f9ca49d924b98609b37ca7c",
+      "bytes_fonte": 9578
+    },
+    "lei-12736-2012": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12736.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "4e5b95829ce47052b5174a44dfefc467d486068bee26c92ac06bc229aa5c1e01",
+      "bytes_fonte": 6081
+    },
+    "lei-13344-2016": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13344.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "69195b19edfde7dcc7cdc9159470ef7e486903f8617498deb6268ffb62f88bd7",
+      "bytes_fonte": 42255
+    },
+    "lei-13769-2018": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13769.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "de382dbdf8c041f749bd76c97c526dc29b5faa19ca14092782c2d8c44a7ecfe6",
+      "bytes_fonte": 22589
+    },
+    "lei-13964-2019": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "4aba7744951149f2a56dd754f214f0b4f29aa87f39b8c42940608b4640c64858",
+      "bytes_fonte": 219503
+    },
+    "lei-14811-2024": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14811.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "87cc7b17c2d9293202e47bcb1e54b5602aac1129e88e9c2d7aa2418abab30eba",
+      "bytes_fonte": 33855
+    },
+    "lei-14843-2024": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14843.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "d715fe9a1595ef129ac99b2fc664b2f548c4ac7911d5f06b129fd3fea8c1180a",
+      "bytes_fonte": 32809
+    },
+    "lei-14994-2024": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "97720c55761b8e2010e511fe75233b2ba40f299c46a55f8b549f35d8db7823ea",
+      "bytes_fonte": 44984
+    },
+    "lei-15159-2025": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15159.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "d2f1b1554d19e21c0772318eadee96949de66e636f5692f575048efecbd3204e",
+      "bytes_fonte": 25408
+    },
+    "lei-15160-2025": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15160.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "c4f90f0cbbc06561c979dc16b1ee736c49e73f72429a712ae90dcb05bdea24f5",
+      "bytes_fonte": 13963
+    },
+    "lei-15280-2025": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "4accec1fdb34e2ed894bf8c3e9c43d33ae3dd08a67680cc58601b918706bf753",
+      "bytes_fonte": 41038
+    },
+    "lei-15358-2026": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "881474ed2b4abf1b3a653707a11c941c32950698a93e2d390e7897bf1143ef2b",
+      "bytes_fonte": 217801
+    },
+    "lei-15402-2026": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15402.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "1db39b7bc38a4ce93e686799022664b53a6cbd29ff3f51ae31a94b7f73e9b257",
+      "bytes_fonte": 18610
+    },
+    "lei-15410-2026": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15410.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "53183a1a623cd0604ca679114801808d75ea96a619e4a1342f5a9fa4ad8bc558",
+      "bytes_fonte": 21277
+    },
+    "lei-15487-2026": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15487.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "1cb4d0e9544c58a3f9a74c47f22603b411776ac041517a7475c6cc94d726b9b5",
+      "bytes_fonte": 59063
+    },
+    "resolucao-cnj-391-2021": {
+      "url": "https://atos.cnj.jus.br/atos/detalhar/3918",
+      "http": 200,
+      "encoding": "utf-8",
+      "sha256_fonte": "f20424aedd4d4da43dcf6b9bc11567d76fbc6de95c7d1865e4937fdab793dca9",
+      "bytes_fonte": 25394
+    },
+    "cp-historico-ep3": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "7348fbc6dd12ad666cb428f491676f05367799841856b5f949bb00da20a006d1",
+      "bytes_fonte": 940144
+    },
+    "lei-11466-2007": {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11466.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "7bd5c88d0b79495e7a7e67bffb455feb7e960b02053e8c8e38ee64504b079c52",
+      "bytes_fonte": 8975
+    },
+    "lei-9714-1998": {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9714.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "764ef38837f24b760996a214af8694c7704b811ce5ffb9f522f754ef00521af9",
+      "bytes_fonte": 14322
+    },
+    "cf-art-5-xliii": {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "d08e00a1009b4f86f02130f1a1f21986c724cc6b448792f585a0b6836bdce18a",
+      "bytes_fonte": 1501690
+    },
+    "stf-tema788-pagina": {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=788",
+      "http": 200,
+      "encoding": "utf-8",
+      "sha256_fonte": "ca30bc089b56903ea65a92306069b025a33405f3a14387a57a20f67d26649547",
+      "bytes_fonte": 61547,
+      "arquivo_original": "fontes-stf/brutos/tema788-pagina.html"
+    },
+    "stf-tema788-andamento": {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4661629&numeroProcesso=848107&classeProcesso=ARE&numeroTema=788",
+      "http": 200,
+      "encoding": "utf-8",
+      "sha256_fonte": "f682f691330932157980381c6a9cf32f7512173c860fe0c63955cacd69902714",
+      "bytes_fonte": 368956,
+      "original_fora_do_pacote": "original fora do pacote: contém nome de pessoa física"
+    },
+    "stf-are848107-detalhe": {
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4661629",
+      "http": 200,
+      "encoding": "utf-8",
+      "sha256_fonte": "5ef620a72cb885cbe9406bfd9eb160152ce10418d566a65bc4646415c7e8e328",
+      "bytes_fonte": 71475,
+      "arquivo_original": "fontes-stf/brutos/processo-detalhe-are848107.html"
+    },
+    "stf-are848107-acordao": {
+      "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15359802125&ext=.pdf",
+      "http": 200,
+      "encoding": "pdf",
+      "sha256_fonte": "803846f1825401b7ba9f38ce466406b991dc0966a58c54cfc20f2aca9c20bc2b",
+      "bytes_fonte": 966451,
+      "original_fora_do_pacote": "original fora do pacote: contém nome de pessoa física"
+    },
+    "stf-are848107-decisao": {
+      "url": "https://portal.stf.jus.br/processos/downloadTexto.asp?id=5815982&ext=RTF",
+      "http": 200,
+      "encoding": "cp1252",
+      "sha256_fonte": "cb38c5894b584c5933e078b202178a7244f208d47481eb82516a4b0f9af98b1c",
+      "bytes_fonte": 2597,
+      "arquivo_original": "fontes-stf/brutos/decisao-julgamento-5815982.rtf"
+    },
+    "stf-are848107-certidao-transito": {
+      "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15360415361&ext=.pdf",
+      "http": 200,
+      "encoding": "pdf",
+      "sha256_fonte": "94054afc1e20b420da532c60ddcafcd2e15b5829c7ddeebd5c5fdba744744ce9",
+      "bytes_fonte": 54095,
+      "original_fora_do_pacote": "original fora do pacote: contém nome de pessoa física"
+    },
+    "stf-are848107-dje-listagem": {
+      "url": "https://portal.stf.jus.br/servicos/dje/listarDiarioJustica.asp?tipoPesquisaDJ=AP&classe=ARE&numero=848107",
+      "http": 200,
+      "encoding": "utf-8",
+      "sha256_fonte": "0e94b1fa5a6d369bcb7305e5eacc1a437a739dc3ea7113af34f63bab9f5949a2",
+      "bytes_fonte": 58695,
+      "arquivo_original": "fontes-stf/brutos/dje-listagem-are848107.html"
+    }
+  },
+  "anexos": [
+    {
+      "arquivo": "lei-7210-lep-integral.md",
+      "fonte": "lep",
+      "caracteres_corpo": 107748,
+      "sha256_corpo": "62f3d5c4597e3ffc3dd3e1c19268cff28b9001fec9632a323971d2d2f9405d85",
+      "linhas_tachadas": 6
+    },
+    {
+      "arquivo": "codigo-penal-cep.md",
+      "fonte": "cp",
+      "caracteres_corpo": 39907,
+      "sha256_corpo": "d5aa6cc48e6fbe48a52fbbb8e4237b2188511b519d8fbab3e555d460e7c1c921",
+      "linhas_tachadas": 5
+    },
+    {
+      "arquivo": "cpp-recursos-cep.md",
+      "fonte": "cpp",
+      "caracteres_corpo": 5600,
+      "sha256_corpo": "bb7feab9763dc6dc6f7b168d99c57557ffccf6d2d90050bdd3404d740589107d",
+      "linhas_tachadas": 1
+    },
+    {
+      "arquivo": "lei-8072-arts-1-2.md",
+      "fonte": "hed",
+      "caracteres_corpo": 6546,
+      "sha256_corpo": "747f1d1b4b223c1a8fb746b53fce96fb0558f121d8d2350f36fda7ee4cec8c40",
+      "linhas_tachadas": 1
+    },
+    {
+      "arquivo": "lei-11343-art-33-par4-e-44.md",
+      "fonte": "drogas",
+      "caracteres_corpo": 758,
+      "sha256_corpo": "347a6cf8e79993fb11385c1711941977df99f3d9287ca2de6a5d610735dea8e5",
+      "linhas_tachadas": 1
+    },
+    {
+      "arquivo": "cf-art-5-incisos-cep.md",
+      "fonte": "cf",
+      "caracteres_corpo": 1821,
+      "sha256_corpo": "3b703c41df47f9f3f049d9eca0547caa09aac6be38a58d8854361500f000a7c5",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "resolucao-cnj-113-compilada.pdf",
+      "fonte": "cnj113",
+      "bytes": 208381,
+      "sha256_arquivo": "676f2ee7f8de320961f5bb2d981e51f04be7c15ddeb2d770615b409524100c98"
+    },
+    {
+      "arquivo": "resolucao-cnj-113-texto.md",
+      "fonte": "cnj113",
+      "caracteres_corpo": 32824,
+      "sha256_corpo": "1f9707029c8a5f8ad223d049ce690f307c63b63e9c7a35768490d03c045b2af4"
+    },
+    {
+      "arquivo": "resolucao-cnj-417-compilada.pdf",
+      "fonte": "cnj417",
+      "bytes": 278223,
+      "sha256_arquivo": "b6975f5a6b725689b4800a6cdbb460a5779e98f2b750163b21be8623c6e80694"
+    },
+    {
+      "arquivo": "resolucao-cnj-417-texto.md",
+      "fonte": "cnj417",
+      "caracteres_corpo": 51689,
+      "sha256_corpo": "c1187a26a5282a412c4b4fe9a55fb23b5065ebb72d492f5a3694143caaa92196"
+    },
+    {
+      "arquivo": "fontes-cep2/cf-art-5-xl.md",
+      "fonte": "cf-art-5-xl",
+      "caracteres_corpo": 62,
+      "sha256_corpo": "9b738c192d72b364a6ae05ac3ceecae363012b8830c3a38a8583b33eba5c0723",
+      "linhas_tachadas": 1
+    },
+    {
+      "arquivo": "fontes-cep2/cpp-647-667.md",
+      "fonte": "cpp-647-667",
+      "caracteres_corpo": 8828,
+      "sha256_corpo": "3096b53dcf2eb7873431e05edd17e81890f045cdf01ec44ff44b4acfd33091d9",
+      "linhas_tachadas": 3
+    },
+    {
+      "arquivo": "fontes-cep2/lei-7210-historico.md",
+      "fonte": "lei-7210-historico",
+      "caracteres_corpo": 124620,
+      "sha256_corpo": "b009944baa547f5ea581da3629ec02d4122aca3524a582246e0e5bbc084a183c",
+      "linhas_tachadas": 86
+    },
+    {
+      "arquivo": "fontes-cep2/lei-8072-historico.md",
+      "fonte": "lei-8072-historico",
+      "caracteres_corpo": 17660,
+      "sha256_corpo": "0b21af99e225de3df84c8bb888c8d30ecdeffe6aa3abe37b4e9eec02e4b34396",
+      "linhas_tachadas": 24
+    },
+    {
+      "arquivo": "fontes-cep2/lei-7209-1984.md",
+      "fonte": "lei-7209-1984",
+      "caracteres_corpo": 49857,
+      "sha256_corpo": "282680b2cc439ffda27f39a5914da4d258510dc6e2749b2c2142260c55fd58b6",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-9268-1996.md",
+      "fonte": "lei-9268-1996",
+      "caracteres_corpo": 2889,
+      "sha256_corpo": "c494d1ef9e83da7e1b6286f15ca43ef7888fee20c9368676f22ea5b50254e606",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-10792-2003.md",
+      "fonte": "lei-10792-2003",
+      "caracteres_corpo": 13272,
+      "sha256_corpo": "19d155bf5f43b120b2aecba1ddad0935fa41c0fbfac0301f300bb21302daa742",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-11464-2007.md",
+      "fonte": "lei-11464-2007",
+      "caracteres_corpo": 1501,
+      "sha256_corpo": "5a662d9d75eb5d28c7933a031877df1179d77b44a5c4c7b1da42e29735067df3",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-11596-2007.md",
+      "fonte": "lei-11596-2007",
+      "caracteres_corpo": 1384,
+      "sha256_corpo": "e329b17e5a4eb9107a4b01bc98a8189a00de23ddd3db02211f2dcdd27428e9ba",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-12234-2010.md",
+      "fonte": "lei-12234-2010",
+      "caracteres_corpo": 1727,
+      "sha256_corpo": "05d82263b3c3aa1baf3c12e33e869f5465dbae9ea74a91c277a49ebd72fbd9a6",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-12258-2010.md",
+      "fonte": "lei-12258-2010",
+      "caracteres_corpo": 4987,
+      "sha256_corpo": "9dda8644a055d6685dc7de048a479c75d99a8983bf1662616c7e51223cea2ff7",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-12433-2011.md",
+      "fonte": "lei-12433-2011",
+      "caracteres_corpo": 3359,
+      "sha256_corpo": "69304f755d9d733220a1c660e39a248f7da731ecf93a4621c61856c9c1244ab3",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-12736-2012.md",
+      "fonte": "lei-12736-2012",
+      "caracteres_corpo": 1382,
+      "sha256_corpo": "cc15cee167d73d56e212fe62d61871255f2eca2e4302ed31a4605063e9bf10d0",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-13344-2016.md",
+      "fonte": "lei-13344-2016",
+      "caracteres_corpo": 13728,
+      "sha256_corpo": "9c90473b1e925b58c43616222079eac705adca9b0404591f345c734bd25765f8",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-13769-2018.md",
+      "fonte": "lei-13769-2018",
+      "caracteres_corpo": 5244,
+      "sha256_corpo": "dd85af82c14999ea167f8335c9ae2c605d502bd6c0931f78f90e7e7bc04fe9c1",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-13964-2019.md",
+      "fonte": "lei-13964-2019",
+      "caracteres_corpo": 94844,
+      "sha256_corpo": "777d2cf6b79de9a1b95810a1ad763187f32e41a90a4ff13a3ebf1416190fd887",
+      "linhas_tachadas": 16
+    },
+    {
+      "arquivo": "fontes-cep2/lei-14811-2024.md",
+      "fonte": "lei-14811-2024",
+      "caracteres_corpo": 10758,
+      "sha256_corpo": "1ca2f8668641a4ac749acd8fec7ec06fe30bbbc32c71559629b7e2d5d2bebd3c",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-14843-2024.md",
+      "fonte": "lei-14843-2024",
+      "caracteres_corpo": 8041,
+      "sha256_corpo": "b7ac2b9efe965c87efe3c18dbf4bcad0ddd77828cca7ce602bf3475d6309379b",
+      "linhas_tachadas": 3
+    },
+    {
+      "arquivo": "fontes-cep2/lei-14994-2024.md",
+      "fonte": "lei-14994-2024",
+      "caracteres_corpo": 11038,
+      "sha256_corpo": "fe98c8411cd6fe3cb1a43372d5f48c39506bece4ead60358167305ceced1fb36",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15159-2025.md",
+      "fonte": "lei-15159-2025",
+      "caracteres_corpo": 6623,
+      "sha256_corpo": "0e64570021a2dea1eaa5cb22928fb38bd209e270e5561157f09f4466da7f3d4b",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15160-2025.md",
+      "fonte": "lei-15160-2025",
+      "caracteres_corpo": 2170,
+      "sha256_corpo": "0cfbaf8724db8a41793dc1280ae0db15aebe7a325725eb910c7c40c40f610082",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15280-2025.md",
+      "fonte": "lei-15280-2025",
+      "caracteres_corpo": 12256,
+      "sha256_corpo": "e6497ab725a3a85beec4e6007a5d6efe35860f70e5120a316eec060e90676388",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15358-2026.md",
+      "fonte": "lei-15358-2026",
+      "caracteres_corpo": 89485,
+      "sha256_corpo": "a486965847e5fefb88a26a6492fe2f587eaaa20886bc68631ac884418596643d",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15402-2026.md",
+      "fonte": "lei-15402-2026",
+      "caracteres_corpo": 3371,
+      "sha256_corpo": "95dd3e6aee12f42adcc306fa19a64be5d61ce83b365c38ae8a89b7e816806f0c",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15410-2026.md",
+      "fonte": "lei-15410-2026",
+      "caracteres_corpo": 4680,
+      "sha256_corpo": "6913364b4edd321fd4568c47c520a4796fde45840815dcadd6a4997e4d5dff58",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/lei-15487-2026.md",
+      "fonte": "lei-15487-2026",
+      "caracteres_corpo": 18541,
+      "sha256_corpo": "27b252492e38600801a769e2bde23b440eb6dcea60a1fd4aefc0a7f89ee5916b",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-cep2/resolucao-cnj-391-2021.md",
+      "fonte": "resolucao-cnj-391-2021",
+      "caracteres_corpo": 16459,
+      "sha256_corpo": "81ee15b1c0f336f5e431f8ffd967bacab6ca9ac936bf456275ba01975fbfa7a2",
+      "linhas_tachadas": 0
+    },
+    {
+      "arquivo": "fontes-ep3/cp-historico-ep3.md",
+      "fonte": "cp-historico-ep3",
+      "caracteres_corpo": 416994,
+      "sha256_corpo": "31b7fd18816cc577a7c012d71bbca9b3fae375d4fc906f54b654dcb43eefb20e"
+    },
+    {
+      "arquivo": "fontes-ep3/lei-11466-2007.md",
+      "fonte": "lei-11466-2007",
+      "caracteres_corpo": 1629,
+      "sha256_corpo": "ed9b447c94d5dea64fdf9429f1087a4d0d481a49058ad0a5761b3c74a34e121c"
+    },
+    {
+      "arquivo": "fontes-ep3/lei-9714-1998.md",
+      "fonte": "lei-9714-1998",
+      "caracteres_corpo": 5516,
+      "sha256_corpo": "a7a7508b5ef486627d684c2c5f9ce98f9c889272ea2c7397dfd0b3fa0a22faad"
+    },
+    {
+      "arquivo": "fontes-ep3/cf-art-5-xliii.md",
+      "fonte": "cf-art-5-xliii",
+      "caracteres_corpo": 313,
+      "sha256_corpo": "8015eee98f415b770975b2a991eb352dc925655a213409e6a319f811e8e63a38"
+    },
+    {
+      "arquivo": "fontes-stf/tema-788-stf.md",
+      "fonte": "stf-tema788-andamento",
+      "fontes_complementares": [
+        "stf-tema788-pagina",
+        "stf-are848107-detalhe",
+        "stf-are848107-acordao",
+        "stf-are848107-decisao",
+        "stf-are848107-certidao-transito",
+        "stf-are848107-dje-listagem"
+      ],
+      "caracteres_corpo": 11554,
+      "sha256_corpo": "def7f2e2930bbce16fd2c4b4559e1ea656fd308ec6c7534c9fea72fce174280a"
+    }
+  ],
+  "limites": [
+    "Decretos de indulto/comutação variam anualmente: 🟡 anual; não capturados.",
+    "NFC apenas declarada; nenhuma normalização aplicada.",
+    "Tema 788/STF capturado em 2026-10-22 (tese, modulação, decisão, acórdão, certidão de trânsito); divergências internas das fontes oficiais registradas, não resolvidas; 2ª parte do CP 112 I, certidão de julgamento da sessão virtual e edições do DJe não capturadas."
+  ],
+  "captura_cep2": "2026-10-01",
+  "matriz_cep2": {
+    "arquivo": "REDACOES-POR-DATA.md",
+    "entradas": 160,
+    "bytes": 121247,
+    "sha256": "cd87229c95539b7fc2432712bb538be4b2966b183c639287d6b064de66a193f4",
+    "contadores": {
+      "entradas_cep2_por_periodo": 89,
+      "unidades_versoes_art1_8072": 51,
+      "entradas_ep3": 17,
+      "blocos_text_cep2": 139,
+      "blocos_text_ep3": 17,
+      "blocos_text_total": 159,
+      "remissoes_sem_bloco_text": 1,
+      "definicao": "entradas = 89 cabecalhos CEP2 por periodo + 51 unidades/versoes do rol art1 + 17 entradas EP3 + 3 entradas STF (Tema 788); blocos text contam transcricoes, excluindo a remissao LEP126-127 apos2011",
+      "entradas_stf": 3,
+      "blocos_text_stf": 3
+    }
+  },
+  "captura_ep3": "2026-10-02",
+  "matriz_ep3": {
+    "entradas": [
+      {
+        "titulo": "CP art. 2º parágrafo único — retroatividade benéfica",
+        "periodo": "desde 1985-01-13",
+        "fonte": "fontes-cep2/lei-7209-1984.md",
+        "inicio": 46,
+        "fim": 46,
+        "sha256_literal": "48ba200512b8cc63e4bad1db2739c58fd2c0d14ffbcf60ece1415ab801ba16f2"
+      },
+      {
+        "titulo": "CP art. 51 — conversão histórica",
+        "periodo": "1985-01-13 a 1996-04-01",
+        "fonte": "fontes-cep2/lei-7209-1984.md",
+        "inicio": 476,
+        "fim": 484,
+        "sha256_literal": "1839002e636394db8ff3d1c7a1dcda4b3c8b5872e4e2fc70f3951ebec671b883"
+      },
+      {
+        "titulo": "CP art. 51 — dívida de valor",
+        "periodo": "1996-04-02 a 2020-01-22",
+        "fonte": "fontes-cep2/lei-9268-1996.md",
+        "inicio": 28,
+        "fim": 28,
+        "sha256_literal": "91da5decbb46d4d716a4fd0073b1ecf8ddff2ab4df0a3745c95d427dba9a23ac"
+      },
+      {
+        "titulo": "CP art. 51 — juízo da execução",
+        "periodo": "desde 2020-01-23",
+        "fonte": "fontes-cep2/lei-13964-2019.md",
+        "inicio": 40,
+        "fim": 40,
+        "sha256_literal": "88a79b15e864682ea94ba89d4ae2699054c2120380b7fe0b0a8d043b4b472ffa"
+      },
+      {
+        "titulo": "CP arts. 96–99 — Lei 7.209/1984",
+        "periodo": "desde 1985-01-13",
+        "fonte": "fontes-cep2/lei-7209-1984.md",
+        "inicio": 828,
+        "fim": 861,
+        "sha256_literal": "a116cf6723816158916ec0915611596ba89625f17a1e9fe2f36908a0a3e7f0ed"
+      },
+      {
+        "titulo": "CP arts. 96–99 — texto republicado com notas",
+        "periodo": "desde 1985-01-13",
+        "fonte": "fontes-ep3/cp-historico-ep3.md",
+        "inicio": 2306,
+        "fim": 2339,
+        "sha256_literal": "e9d7abf303c709b3cb80e3505d89b2c10797ef33d0be376759f98a0d8118c695"
+      },
+      {
+        "titulo": "LEP art. 50 VII — aparelho de comunicação",
+        "periodo": "desde 2007-03-29",
+        "fonte": "fontes-ep3/lei-11466-2007.md",
+        "inicio": 28,
+        "fim": 34,
+        "sha256_literal": "e6e1f4e55eba40b39ba745d4e0b498bf8de7a0073911469c21402ca9f247dce5"
+      },
+      {
+        "titulo": "LEP art. 50 VIII — perfil genético",
+        "periodo": "desde 2020-01-23",
+        "fonte": "fontes-cep2/lei-13964-2019.md",
+        "inicio": 540,
+        "fim": 546,
+        "sha256_literal": "8de003d6701ac84d82cfaad22891018e0ec95cb3ee5b39e8d625c23bc3747092"
+      },
+      {
+        "titulo": "LEP art. 146-C parágrafo único VIII–IX",
+        "periodo": "desde 2024-04-11",
+        "fonte": "fontes-cep2/lei-14843-2024.md",
+        "inicio": 104,
+        "fim": 112,
+        "sha256_literal": "c701bdeca710ca581616eaba9460a1e6044ab07d472889fc75f0c794cbcd7b3b"
+      },
+      {
+        "titulo": "LEP art. 146-E — origem",
+        "periodo": "2024-10-10 a 2025-12-07",
+        "fonte": "fontes-cep2/lei-14994-2024.md",
+        "inicio": 146,
+        "fim": 148,
+        "sha256_literal": "e616dc5ccd09dc72a95549096615e06e7430b91e1ea15a8b7e04f09dabe1af0c"
+      },
+      {
+        "titulo": "LEP art. 146-E — ampliação",
+        "periodo": "desde 2025-12-08",
+        "fonte": "fontes-cep2/lei-15280-2025.md",
+        "inicio": 126,
+        "fim": 128,
+        "sha256_literal": "bc2cab13abc4480c9800bbb9a159f18b1b873c7c9d276ccbfc6f7b71c880e5c2"
+      },
+      {
+        "titulo": "CP arts. 44–48 — restritivas e conversões anteriores",
+        "periodo": "1985-01-13 a 1998-11-25",
+        "fonte": "fontes-cep2/lei-7209-1984.md",
+        "inicio": 408,
+        "fim": 453,
+        "sha256_literal": "aedecedec54cc6dc74353b07a556bc3e626c26018cc4de158c16e251ad77bc5a"
+      },
+      {
+        "titulo": "CP arts. 44–47 — Lei 9.714/1998",
+        "periodo": "desde 1998-11-26",
+        "fonte": "fontes-ep3/lei-9714-1998.md",
+        "inicio": 46,
+        "fim": 95,
+        "sha256_literal": "238c1d48961747e1bdf691a1111936185299dae433232662bb4b4415cc1c8f00"
+      },
+      {
+        "titulo": "CP arts. 77 §2º e 78 §2º — originais",
+        "periodo": "77 §2º: 1985-01-13 a 1998-11-25; 78 §2º: 1985-01-13 a 1996-04-01",
+        "fonte": "fontes-cep2/lei-7209-1984.md",
+        "inicio": 674,
+        "fim": 697,
+        "sha256_literal": "faed5d650bb750228e16213f04e5eecc827b97fb9d5490647d957083e003eb66"
+      },
+      {
+        "titulo": "CP art. 77 §2º — sursis etário ou humanitário",
+        "periodo": "desde 1998-11-26",
+        "fonte": "fontes-ep3/lei-9714-1998.md",
+        "inicio": 100,
+        "fim": 105,
+        "sha256_literal": "f3482fcb750e99d04d4ad2abc2c322373f5578db078ba21d368e478712c1ee8f"
+      },
+      {
+        "titulo": "CP art. 78 §2º — condições cumulativas",
+        "periodo": "desde 1996-04-02",
+        "fonte": "fontes-cep2/lei-9268-1996.md",
+        "inicio": 32,
+        "fim": 38,
+        "sha256_literal": "4ff5cd36a9f8776cc59a0af33f9fa8e97288debcd9c0f511433a2814e417492c"
+      },
+      {
+        "titulo": "CF art. 5º XLIII — anistia e graça",
+        "periodo": "desde 1988-10-05",
+        "fonte": "fontes-ep3/cf-art-5-xliii.md",
+        "inicio": 14,
+        "fim": 14,
+        "sha256_literal": "c3a1ac0f436d559e25db34d92e7dea60348755235f2d9ca0866d1670607cda49"
+      }
+    ],
+    "inicio_complemento": 1229,
+    "arquivo": "REDACOES-POR-DATA.md"
+  },
+  "captura_stf": "2026-10-22",
+  "matriz_stf": {
+    "entradas": [
+      {
+        "titulo": "Tema 788/STF — tese fixada",
+        "fonte": "fontes-stf/tema-788-stf.md",
+        "inicio": 51,
+        "fim": 51,
+        "sha256_literal": "371b43e4d01597df8c4078d8e1c5ff377137fd9c401f958b2e45017c51bdf9cf"
+      },
+      {
+        "titulo": "Tema 788/STF — modulação (decisão de julgamento)",
+        "fonte": "fontes-stf/tema-788-stf.md",
+        "inicio": 75,
+        "fim": 75,
+        "sha256_literal": "991cb096ebad634fdbf977d71513ae3741c98c4c7f1156ba7021d27f6b86fdab"
+      },
+      {
+        "titulo": "Tema 788/STF — fora da modulação (voto do Relator)",
+        "fonte": "fontes-stf/tema-788-stf.md",
+        "inicio": 97,
+        "fim": 97,
+        "sha256_literal": "bce5cbc626ec718673123e5b184a9c70d11f4468f7a1a4180bca548a81ab61cd"
+      }
+    ],
+    "secao": "### Tema 788/STF",
+    "arquivo": "REDACOES-POR-DATA.md",
+    "ressalvas": "divergências literais das fontes oficiais (fronteira 11–12/11/2020, ADCs citadas, \"dá provimento\" × \"negou provimento\", redação da ementa) registradas e não resolvidas"
+  }
+}

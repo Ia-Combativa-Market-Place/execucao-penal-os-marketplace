@@ -1,0 +1,8 @@
+{
+  "name": "execucao-penal-os",
+  "version": "0.1.0",
+  "description": "Apoio ao advogado da defesa do apenado em toda a execução penal, com cálculo rastreável, temporalidade e revisão humana.",
+  "author": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  }
+}
