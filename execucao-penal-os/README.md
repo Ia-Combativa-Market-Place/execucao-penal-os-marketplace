@@ -1,6 +1,6 @@
 # Execução Penal OS
 
-Plugin `execucao-penal-os` · versão 0.1.0 · Sbroggio Advocacia & IA Combativa.
+Plugin `execucao-penal-os` · versão 0.1.1 · Sbroggio Advocacia & IA Combativa.
 
 Produto vendido sob licença de uso: o código pode estar em repositório público para viabilizar a instalação, mas não é software livre. Condições em [LICENCA](LICENCA).
 

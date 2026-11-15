@@ -9,7 +9,7 @@ description: "Configura o Execução Penal OS para a defesa do apenado, com past
 
 ## Pasta e índice privados
 
-Solicitar ao advogado uma pasta privada fora do source, do AIOX compartilhado e de qualquer pacote do plugin. Uma pasta por cliente e matéria. Antes de gravar, confirmar caminho e acesso; nunca vasculhar, copiar autos ou enviar dados a serviço externo por iniciativa própria. Se acesso faltar, registrar `PENDENTE DE PROVA` e não alegar persistência.
+Solicitar ao advogado uma pasta privada fora do source, de qualquer repositório compartilhado e de qualquer pacote do plugin. Uma pasta por cliente e matéria. Antes de gravar, confirmar caminho e acesso; nunca vasculhar, copiar autos ou enviar dados a serviço externo por iniciativa própria. Se acesso faltar, registrar `PENDENTE DE PROVA` e não alegar persistência.
 
 Ler o índice existente antes de criar matéria. Registrar apenas identificador privado, cliente, título/guia, juízo, caminho e estado, com o mínimo de dados necessário para localizar a execução e detectar duplicidade ou conflito. Preservar registros anteriores; não criar caso fictício. Documentos e dados do cliente permanecem na pasta privada da matéria.
 
