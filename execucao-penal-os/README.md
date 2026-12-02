@@ -27,8 +27,8 @@ São 22 skills e 19 comandos:
 
 ## Como instalar
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/execucao-penal-os-marketplace` → Sincronizar; depois instale **execucao-penal-os** em Plugins.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/execucao-penal-os-marketplace` e `claude plugin install execucao-penal-os@execucao-penal-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/execucao-penal-os-marketplace` → Sincronizar; depois instale **execucao-penal-os** em Plugins.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/execucao-penal-os-marketplace` e `claude plugin install execucao-penal-os@execucao-penal-os-marketplace`.
 
 Depois de instalar, rode `/execucao-penal-install` para configurar a pasta privada dos casos e conduza o caso por `/execucao-penal-master`.
 
